@@ -1,4 +1,4 @@
-![Home Maintenance Tracker 家居維修保養追蹤表](docs/promo.png)
+![Bilingual home maintenance tracker Excel and Google Sheets template 雙語家居維修保養追蹤表範本](docs/promo.png)
 
 # Bilingual Home Maintenance Tracker — Excel & Google Sheets Template / 雙語家居維修保養追蹤表範本
 
@@ -46,6 +46,20 @@ Format: editable .xlsx spreadsheet, no macros — open in Microsoft Excel or Goo
 
 - 電郵：kings-museing@muse.ai
 - GitHub Issues：<https://github.com/the-little-tools/home-maintenance-tracker-trial/issues>
+
+## FAQ / 常見問題
+
+**How do I open this template in Google Sheets?** Download the .xlsx file, then in Google Sheets choose File > Import > Upload, or upload it to Google Drive and open it with Google Sheets. Make your own copy before entering your data.
+
+**點樣喺 Google Sheets 開啟呢個範本？** 下載 .xlsx 檔案後，喺 Google Sheets 揀「檔案 > 匯入 > 上載」，或上載至 Google Drive 再以 Google Sheets 開啟；輸入資料前先複製一份自己的副本。
+
+**Is this template in Traditional Chinese and English?** Yes — every label is bilingual (English / 繁體中文), so Traditional Chinese and English readers can use the same spreadsheet.
+
+**呢個範本係咪繁體中文同英文雙語？** 係，每個欄位標籤都係中英雙語（English / 繁體中文），繁體中文同英文讀者都可以用同一份試算表。
+
+**What format is it, and does it need macros?** It is an editable .xlsx spreadsheet with no macros. Open it in Microsoft Excel or Google Sheets, clear the sample data, and start entering your own.
+
+**係咩格式？需唔需要巨集？** 係可編輯嘅 .xlsx 試算表，不含巨集。可用 Microsoft Excel 或 Google Sheets 開啟，清除範例資料後即可輸入自己嘅資料。
 
 ## More Bilingual Excel & Google Sheets Templates / 更多雙語範本
 
