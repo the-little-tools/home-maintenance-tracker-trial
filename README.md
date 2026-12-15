@@ -4,6 +4,8 @@
 
 中英雙語（English / 繁體中文）Excel 與 Google Sheets 家居維修保養追蹤表範本（home repair & appliance maintenance tracker template），協助你記錄家居維修、保養事項與相關開支。A bilingual (EN-ZH) home maintenance tracker spreadsheet for recording home repairs, maintenance tasks, and related costs.
 
+Editable .xlsx file with no macros — open in Microsoft Excel or Google Sheets. / 可編輯 .xlsx 檔案，不含巨集——可用 Microsoft Excel 或 Google Sheets 開啟。
+
 ## 免費試用版 Free trial
 
 - 檔案：[`Home_Maintenance_Tracker_Trial_EN-ZH.xlsx`](Home_Maintenance_Tracker_Trial_EN-ZH.xlsx)
