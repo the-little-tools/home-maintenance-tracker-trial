@@ -1,2 +1,43 @@
-# home-maintenance-tracker-trial
-Bilingual home maintenance tracker — free trial (3 sheets), full version US$0.50 via Payhip/Ko-fi
+![Home Maintenance Tracker 家居維修保養追蹤表](docs/promo.png)
+
+# Home Maintenance Tracker 家居維修保養追蹤表
+
+中英雙語（EN-ZH）家居維修保養追蹤試算表，協助你記錄家居維修、保養事項與相關開支。A bilingual (EN-ZH) home maintenance tracker spreadsheet for recording home repairs, maintenance tasks, and related costs.
+
+## 免費試用版 Free trial
+
+- 檔案：[`Home_Maintenance_Tracker_Trial_EN-ZH.xlsx`](Home_Maintenance_Tracker_Trial_EN-ZH.xlsx)
+- 試用版包含 **3 張工作表（3 sheets）**，中英雙語介面。
+- 格式：Excel `.xlsx`，可使用 Microsoft Excel 或相容的試算表軟體開啟。
+
+下載方式：點選上方檔案連結，再點選下載按鈕即可。
+
+## 完整版 Full version — US$0.50
+
+完整版售價 **US$0.50**，將透過以下商店販售。下列為商店連結（placeholder store links，完整版商品連結上架後更新）：
+
+- Payhip：<https://payhip.com/Thetoolforyoutouse>
+- Ko-fi：<https://ko-fi.com/effectivetools/shop>
+
+## 使用方式 How to use
+
+1. 下載試用版 `.xlsx` 檔案。
+2. 使用 Excel 或相容軟體開啟。
+3. 依工作表內的欄位與說明填寫你的家居維修保養紀錄。
+
+## AI 披露 AI disclosure
+
+本試算表與宣傳素材在製作過程中使用了 AI 工具協助（created with AI assistance），並經人工檢查後發布。內容僅供一般記錄用途，不構成專業維修、水電或安全建議；涉及安全的事項請諮詢合格專業人員。
+
+## 授權 Licence
+
+- 試用版：可免費下載作個人試用與評估，不得轉售、再散布或冒充原創發布。
+- 完整版：購買後供個人使用，不得轉售、再散布或公開分享檔案。
+- © the-little-tools. All rights reserved.
+
+## 支援 Support
+
+如有問題或建議，歡迎聯絡：
+
+- 電郵：kings-museing@muse.ai
+- GitHub Issues：<https://github.com/the-little-tools/home-maintenance-tracker-trial/issues>
