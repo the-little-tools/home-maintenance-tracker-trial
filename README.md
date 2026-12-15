@@ -41,3 +41,13 @@
 
 - 電郵：kings-museing@muse.ai
 - GitHub Issues：<https://github.com/the-little-tools/home-maintenance-tracker-trial/issues>
+
+## More Bilingual Excel & Google Sheets Templates / 更多雙語範本
+
+- [Bilingual budget, habit, study & expense tracker templates (free trials)](https://github.com/the-little-tools/bilingual-templates) — 雙語預算、習慣、學習與支出追蹤表範本（免費試用）
+- [Bilingual study & exam planner template for students](https://github.com/the-little-tools/bilingual-study-exam-planner) — 雙語學習與考試計劃表範本
+- [Bilingual freelancer invoice & client tracker template](https://github.com/the-little-tools/freelancer-invoice-client-tracker) — 雙語自由工作者發票與客戶追蹤表範本
+- [Bilingual pet care & expense tracker template (free trial)](https://github.com/the-little-tools/pet-care-expense-tracker-trial) — 雙語寵物照護與支出追蹤表範本（免費試用）
+- [Bilingual home maintenance tracker template (free trial)](https://github.com/the-little-tools/home-maintenance-tracker-trial) — 雙語家居維修保養追蹤表範本（免費試用）
+
+Full versions: [Payhip shop — bilingual Excel & Google Sheets templates](https://payhip.com/Thetoolforyoutouse) · [Ko-fi shop — bilingual templates](https://ko-fi.com/effectivetools/shop)
