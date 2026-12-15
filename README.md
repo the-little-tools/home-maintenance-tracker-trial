@@ -14,7 +14,10 @@
 
 ## 完整版 Full version — US$0.50
 
-完整版售價 **US$0.50**，將透過以下商店販售。下列為商店連結（placeholder store links，完整版商品連結上架後更新）：
+完整版售價 **US$0.50**，可透過以下正式商店購買。
+
+### Official Store Links / 正式商店連結
+
 
 - Payhip：<https://payhip.com/Thetoolforyoutouse>
 - Ko-fi：<https://ko-fi.com/effectivetools/shop>
