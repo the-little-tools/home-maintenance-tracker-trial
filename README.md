@@ -1,8 +1,8 @@
 ![Home Maintenance Tracker 家居維修保養追蹤表](docs/promo.png)
 
-# Home Maintenance Tracker 家居維修保養追蹤表
+# Bilingual Home Maintenance Tracker — Excel & Google Sheets Template / 雙語家居維修保養追蹤表範本
 
-中英雙語（EN-ZH）家居維修保養追蹤試算表，協助你記錄家居維修、保養事項與相關開支。A bilingual (EN-ZH) home maintenance tracker spreadsheet for recording home repairs, maintenance tasks, and related costs.
+中英雙語（English / 繁體中文）Excel 與 Google Sheets 家居維修保養追蹤表範本（home repair & appliance maintenance tracker template），協助你記錄家居維修、保養事項與相關開支。A bilingual (EN-ZH) home maintenance tracker spreadsheet for recording home repairs, maintenance tasks, and related costs.
 
 ## 免費試用版 Free trial
 
